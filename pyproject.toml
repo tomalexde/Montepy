@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yourpackage"
+version = "0.1.0dev00"
+description = "Mandatory project for UCPH DatF course"
+requires-python = "<=3.10"
+
+authors = [
+    { name = "Tomas Alexander Dolma Eichler",
+    email = "rph140@ku.dk"},
+]
